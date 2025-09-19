@@ -1,0 +1,125 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids
+lib-cov
+coverage
+*.lcov
+.nyc_output
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+out/
+*.out
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# OS images (large files)
+images/os/*.iso
+images/os/*.img
+images/os/*.wim
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# PM2
+.pm2/
+ecosystem.config.js
+
+# Redis dump
+dump.rdb
+
+# MongoDB dump
+dump/
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.cer
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.dll
+*.exe
+*.msi
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# Documentation build
+docs/_build/
+docs/.vuepress/dist/
+
+# Secrets
+secrets/
+private/
+*.secret
